@@ -1,17 +1,23 @@
-**Jeedom : 1ere connexion - login: admin pwd: admin**   
-**Jeedom : changer mot de passe - Profil\Admin\Sécurité\ XXXXXX**   
+**Jeedom : 1ere connexion - login: admin pwd: admin** 
+  
+**Jeedom : changer mot de passe - Profil\Admin\Sécurité\ XXXXXX**  
+ 
 **Jeedom : associer  compte market - Configuration\Misesàjour\Market user: XXXXX pwd: XXXXX**
-### Jeedom : sauvegarde serveur Samba   
-Sauvegarde de la base de donnée jeedom sur serveur Samba : utiliser le DD de la Livebox   
-Ajout d'un serveur Samba dans **Configuration\mises à jour:**     
-[Backup]IP: 192.168.1.XXX   
-[Backup] Utilisateur: XXXXX   
-[Backup] Mot de passe: XXXXX   
-[Backup] Partage: //192.168.1.XXX/XXXXX   
-[Backup] Chemin: /JeedomBkp   
 
-**Jeedom : sauvegarde locale - Sauvegardes\nombre de sauvegarde 7 taile max : 5000**
+**Jeedom : configuration\Réseaux**   
+    Accès Interne:   
+        Protocole: 192.168.1.XXX:80   
+    Accès Externe:
+        Protocole: XXXX.ddns.net:443   
 
+**Jeedom : configuration\Mises à jour\Samba**   
+    [Backup]IP: 192.168.1.XXX   
+    [Backup] Utilisateur: XXXXX   
+    [Backup] Mot de passe: XXXXX   
+    [Backup] Partage: //192.168.1.XXX/XXXXX   
+    [Backup] Chemin: /JeedomBkp     
 
->Pour se connecter sur un partage Samba:   
-`smbclient \\\\192.168.1.XXX\\[sharename] -U [username]`   
+**Jeedom : gestion des plugins\Zwave**   
+    Port clé Z-Wave : Raspberry pi (/dev/tty/AMAO)   
+    Port du Serveur (laisser vide par défault) : 8083   
+
