@@ -13,3 +13,6 @@ _La roue crantée apparait à chaque clic sur jeedom : pb de perf_
 
 # Logiciel
 * Au 15/05/2019 Jeedom V3.2.16
+
+# Schéma reseau
+![](https://github.com/Manu31240/Domotique/blob/master/reseauDomotique.png)
