@@ -12,7 +12,7 @@ Ouvrir les ports :
 Créer un nom DNS : [name] 
     **Livebox : Reseau\DNS**   
        
-Créer un nom de domaine statique no-ip : 
+Créer un nom de domaine statique no-ip : (créer un hostname, noter son @ip pour la renseigner dans la livebox)
 ```
 ssh pi@name (Par défaut user=pi password=raspberry)
 sudo raspi-config
