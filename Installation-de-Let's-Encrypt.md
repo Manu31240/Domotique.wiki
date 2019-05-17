@@ -9,6 +9,9 @@ sudo a2enmod ssl
    
    
 ```
+deb http://deb.debian.org/debian stretch-backports main
+sudo apt-get update
+sudo apt-get -t stretch-backports install "package"
 sudo apt-get install python-certbot-apache -t stretch-backports
 sudo certbot --apache
 Enter email address (used for urgent renewal and security notices) (Enter 'c' to cancel): 
