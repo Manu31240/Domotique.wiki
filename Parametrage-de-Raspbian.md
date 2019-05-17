@@ -1,17 +1,23 @@
-_image dispo : 2018-06-27-raspbian-stretch-lite_  [source Raspbian](https://www.raspberrypi.org/downloads/raspbian/)   
-Utiliser ApplePi Baker pour enregistrer l'image sur la SD card (prévoir une carte de 16Go)   
-Fixer l'adresse sur la livebox : 192.168.1.XXX dans **Livebox: Reseau/DHCP/Baux DHCP statiques**   
+>_image dispo : 2018-06-27-raspbian-stretch-lite_  [source Raspbian](https://www.raspberrypi.org/downloads/raspbian/)  
+ 
+Utiliser ApplePi Baker pour enregistrer l'image sur la SD card (prévoir une carte de 15Go)   
+Fixer l'adresse sur la livebox : 192.168.1.XXX  **Livebox : Reseau\DHCP\Baux DHCP statiques**   
+
 Ouvrir les ports :   
 * 8083 par defaut port  URL jeedom Zwave   
 * 80 accès interne http   
 * 443 accès externe https
-dans **Livebox: Reseau/NAT/PAT**   
-Créer un nom DNS : [name] dans **Livebox: Reseau/DNS**       
+ **Livebox : Reseau\NAT/PAT**   
+
+Créer un nom DNS : [name] 
+    **Livebox : Reseau\DNS**   
+       
+Créer un nom de domaine statique no-ip : 
 ```
 ssh pi@name (Par défaut user=pi password=raspberry)
 sudo raspi-config
 ```
-_Change User Password: Modifier le mot de passe de Pi : XXXXX_   
+>_Change User Password: Modifier le mot de passe de Pi : XXXXX_   
 _Internationalisation Options :Change Timezone : Europe\Paris -Change Locale : [*] en_US.UTF-8 UTF-8 / fr_FR.UTF-8_   
 _Interface Options : Enable SSH_   
 _Advanced Option : Expand Filesystem_   
