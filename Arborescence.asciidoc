@@ -9,16 +9,16 @@ home/pi
 │   │   └── phmeter  
 │   │       └── phmeter.ino  
 │   ├── JeedomBkp  
-│   │   ├── backup-Jeedom-3.2.16-20XX-XX-XX-XXhXX.tar.gz
+│   │   └── backup-Jeedom-3.2.16-20XX-XX-XX-XXhXX.tar.gz
 │   ├── jesuisla
 │   ├── Reolink
 │   │   ├── camXXXXXX
 │   │   ├── camXXXXX
 │   │   │   └── YYYY
-│   │   │       ├── MM
-│   │   │       │   ├── DD
-│   │   │       │   │   ├── camXXXXX_XX_20XXXXXXXXXXX.jpg
-│   │   │       │   │   ├── camXXXXX_XX_20XXXXXXXXXXX.mp4
+│   │   │       └── MM
+│   │   │           └── DD
+│   │   │               ├── camXXXXX_XX_20XXXXXXXXXXX.jpg
+│   │   │               └── camXXXXX_XX_20XXXXXXXXXXX.mp4
 │   │   └── camXXXXX
 │   └── RFLink_v1.1_r48
 │       ├── Readme_Loader.txt
