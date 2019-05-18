@@ -32,7 +32,7 @@ Image **hebdomadaire** de la SD Card sur Airport (Time Capsule de Apple). Utilis
 
 [img-backup.sh](https://github.com/Manu31240/Domotique/blob/master/Scripts/img-backup.sh)     
 
-```bash
+```
 mkdir /home/pi/Scripts/Backup
 cd /home/pi/Scripts/Backup
 sudo nano img-backup.sh
@@ -41,7 +41,7 @@ sudo chmod +x img-backup.sh
 ```
 
 Modif de la crontab :   
-```bash
+```
 sudo crontab -e
 # image disque tous les lundis à 2h
 0 2 * * 1 /home/pi/Scripts/Backup/img-backup.sh
@@ -50,7 +50,7 @@ sudo crontab -e
 le script utilise Telegram pour envoyer un message lorsque le backup est successful ou failed   
 [tg.sh](https://github.com/Manu31240/Domotique/blob/master/Scripts/tg.sh)     
 
-```bash
+```
 mkdir /home/pi/Scripts/Telegram
 cd /home/pi/Scripts/Telegram
 sudo nano tg.sh

@@ -1,5 +1,5 @@
 Il s'agit du paramétrage de Telegram en ligne de commande pour envoyer des messages par script shell.   
-```bash
+```
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev make
@@ -10,7 +10,7 @@ git clone --recursive https://github.com/vysheng/tg.git && cd tg
 Le plus simple utiliser fileZilla pour faire la modif du fichier ligne par ligne
 L'ancien fichier est renommé en rsa_pem_openssl_old.c : 
 
-```bash
+```
 $./configure && make
 ```
 

@@ -16,22 +16,22 @@
     [Backup] Chemin: /JeedomBkp     
 
 ##Plugins: Gestion des plugins
-###App Mobile
-###Bluetooth adv
-###Caméra
-###Homebridge
-###Ifttt
-###Infos du jour
-###Mode
-###Network
-###Outil de developpement
-###Rflink
-###Script
-###Tado
-###Telegram
-###Virtuel
-###Météo
-###Widget
+###App Mobile  
+###Bluetooth adv  
+###Caméra  
+###Homebridge  
+###Ifttt  
+###Infos du jour  
+###Mode  
+###Network  
+###Outil de developpement  
+###Rflink  
+###Script  
+###Tado  
+###Telegram  
+###Virtuel  
+###Météo  
+###Widget  
 
 ###Zwave   
     Port clé Z-Wave : Raspberry pi (/dev/tty/AMAO)   

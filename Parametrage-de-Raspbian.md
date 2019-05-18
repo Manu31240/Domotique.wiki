@@ -28,7 +28,7 @@ _Interface Options : Enable SSH_
 _Advanced Option : Expand Filesystem_   
 _Update_   
 _Finish_   
-```bash
+```
 sudo apt-get update (=au moins 30min sur PI1)
 sudo apt-get upgrade (= env 5min)
 sudo passwd root (même pwd que pi)
