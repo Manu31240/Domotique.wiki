@@ -6,7 +6,8 @@ Avec d'un coté le % d'humidité, le degré de fertilisant et de l'autre les don
 La position du Raspberry et des sondes m'obligent à ajouter une antenne bluetooth.
 
 ##### Matériel  
-|Raspberry PI 1B       |     |  
+|Raspberry PI 1B       |     |
+| ---                  | --- |  
 |Antenne 12dbi         |14€  |  
 |Clé USB Bluetooth Sena|36€  |  
 |Sonde MiFlora         |20€  |
@@ -14,7 +15,7 @@ La position du Raspberry et des sondes m'obligent à ajouter une antenne bluetoo
 ```
 sudo apt-ugrade
 sudo apt-update
-``
+```
 
 Pour que le plugin puisse ecrire les fichiers il faut changer les droits du repertoire :
 `sudo chown -R pi:pi blea`  
