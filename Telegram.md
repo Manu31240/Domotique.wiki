@@ -10,7 +10,9 @@ git clone --recursive https://github.com/vysheng/tg.git && cd tg
 Le plus simple utiliser fileZilla pour faire la modif du fichier ligne par ligne
 L'ancien fichier est renommé en rsa_pem_openssl_old.c : 
 
-`$./configure && make`
+```bash
+$./configure && make
+```
 
 Utilisé lors de chaque script shell pour s'assurer de la bonne exécution:   
 [tg.sh](https://github.com/Manu31240/Domotique/blob/master/Scripts/tg.sh) 
