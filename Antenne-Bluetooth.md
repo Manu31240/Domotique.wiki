@@ -6,8 +6,9 @@ Avec d'un coté le % d'humidité, le degré de fertilisant et de l'autre les don
 La position du Raspberry et des sondes m'obligent à ajouter une antenne bluetooth.
 
 ##### Matériel  
-|Raspberry PI 1B       |     |
-| ---                  | --- |  
+|Matériel              |  €  |
+| ---                  | --- |
+|Raspberry PI 1B       |     |   
 |Antenne 12dbi         |14€  |  
 |Clé USB Bluetooth Sena|36€  |  
 |Sonde MiFlora         |20€  |
@@ -38,4 +39,3 @@ connect C4:7C:8D:6A:42:77
 
 ### liens
 https://www.maison-et-domotique.com/73252-raspberry-pi-zero-w-realiser-antenne-bluetooth-blea-jeedom/
-`
