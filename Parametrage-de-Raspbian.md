@@ -13,7 +13,8 @@ Créer un nom DNS : [name]
     **Livebox : Reseau\DNS**   
        
 Créer un nom de domaine statique no-ip : (créer un hostname, noter son @ip pour la renseigner dans la livebox)
-**Livebox : Reseau\DynDNS**   
+**Livebox : Reseau\DynDNS**  
+ 
 |Service   	|Nom d'hôte/de domaine   	|Email utilisateur   	|Mot de passe   |   
 |:--------:	|:------------------------:	|:--------------------:	|:------------:	|    
 |No-IP      |	xxxxxx.ddns.net         |xxx.xxx@xxxx.fr        |*******        |   
