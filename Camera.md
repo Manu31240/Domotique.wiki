@@ -4,12 +4,12 @@ Elles sont d'abord intégrées via l'apps mobile et le scan du qrcode puis param
 
 Lorsque la caméra est enregistrée sur le réseau, son @ip est ajoutée dans le DHCP statique de la livebox.   
 ## Paramètres Reolink Client
-UID : 192.168.1.29  
+UID : 192.168.1.XXX  
 Port : 9000  
 Username : admin  
 Password : XXXXX  
 
-###Settings
+### Settings
 * Encode  
     [Stream Type] : Fluent  
     [Resolution] : 640x480  
@@ -47,13 +47,13 @@ Password : XXXXX
     [Onvif Port] : 8000  
  * Motion    
     [Sensitivity] : 31  
-##Jeedom Caméra  
+## Jeedom Caméra  
 Un fois le plugin ajouté et configuré(il n'y a rien à faire), on ajoute une caméra.  
 ### Paramètres Equipement
 Nom de l'équipement caméra : camXXXXX  
-IP : //192.168.1.XXX:818
-Nom d'utilisateur : XXXXX
-Mot de passe : ••••••••••
+IP : //192.168.1.XXX:818  
+Nom d'utilisateur : XXXXX  
+Mot de passe : ••••••••••  
 URL de snaphot:  
 http://192.168.1.XXX/cgi-bin/api.cgi?cmd=Snap&channel=0&rs=wuuPhkmUCeI9WG7C&user=XXXXX&password=XXXXX  
 URL du flux :  
@@ -61,7 +61,4 @@ rtsp://XXXXX@192.168.1.XXX:554//h264Preview_01_main
 
 #### liens :
 https://reolink.com/wp-content/uploads/2017/01/Reolink-CGI-command-v1.61.pdf
-
-URL de snaphot
-http://192.168.1.29/cgi-bin/api.cgi?cmd=Snap&channel=0&rs=wuuPhkmUCeI9WG7C&user=admin&password=Candidat84
 https://support.reolink.com/hc/en-us/articles/360007011233-How-to-Capture-Live-JPEG-Image-of-Reolink-Cameras-via-Web-Browsers
