@@ -2,7 +2,7 @@ Structure des arborescences des machines
 
 ## Raspberry PI
 home/pi   
-.
+.  
 ├── airportShare  
 ├── liveboxShare  
 │   ├── Arduino  
