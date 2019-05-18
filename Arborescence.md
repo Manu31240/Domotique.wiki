@@ -3,12 +3,12 @@ Structure des arborescences des machines
 ## Raspberry PI
 home/pi   
 .
-├── airportShare
-├── liveboxShare
-│   ├── Arduino
-│   │   └── phmeter
-│   │       └── phmeter.ino
-│   ├── JeedomBkp
+├── airportShare  
+├── liveboxShare  
+│   ├── Arduino  
+│   │   └── phmeter  
+│   │       └── phmeter.ino  
+│   ├── JeedomBkp  
 │   │   ├── backup-Jeedom-3.2.16-20XX-XX-XX-XXhXX.tar.gz
 │   ├── jesuisla
 │   ├── Reolink
