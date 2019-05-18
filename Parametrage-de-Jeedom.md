@@ -5,10 +5,8 @@
 **Jeedom : associer  compte market - Configuration\Misesàjour\Market user: XXXXX pwd: XXXXX**
 
 **Jeedom : configuration\Réseaux**   
-    Accès Interne:   
-        Protocole: 192.168.1.XXX:80   
-    Accès Externe:
-        Protocole: XXXX.ddns.net:443   
+    Accès Interne : Protocole : 192.168.1.XXX:80   
+    Accès Externe : Protocole : XXXX.ddns.net:443   
 
 **Jeedom : configuration\Mises à jour\Samba**   
     [Backup]IP: 192.168.1.XXX   
