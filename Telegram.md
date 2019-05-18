@@ -11,7 +11,7 @@ Le plus simple utiliser fileZilla pour faire la modif du fichier ligne par ligne
 L'ancien fichier est renommé en rsa_pem_openssl_old.c : 
 
 ```
-$./configure && make
+./configure && make
 ```
 
 Utilisé lors de chaque script shell pour s'assurer de la bonne exécution:   

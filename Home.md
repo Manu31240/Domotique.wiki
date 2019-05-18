@@ -27,4 +27,4 @@ _La roue crantée apparait à chaque clic sur jeedom : pb de perf_
 * Adobe Illustrator CC 2017
 
 # Schéma reseau
-![](https://github.com/Manu31240/Domotique/blob/master/reseauDomotique.png)
+![](https://github.com/Manu31240/Domotique/blob/master/Schema/reseauDomotique.pdf)

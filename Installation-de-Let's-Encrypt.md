@@ -14,7 +14,7 @@ sudo apt-get update
 sudo apt-get -t stretch-backports install "package"
 sudo apt-get install python-certbot-apache -t stretch-backports
 sudo certbot --apache
-Enter email address ( used for urgent renewal and security notices) (Enter 'c' to cancel): 
+"Enter email address( used for urgent renewal and security notices) (Enter 'c' to cancel):" 
 (A)gree/(C)ancel: A
 (Y)es/(N)o: N
 No names were found in your configuration files. Please enter in your domain
