@@ -38,4 +38,7 @@ connect C4:7C:8D:6A:42:77
 ```
 
 ### liens
-https://www.maison-et-domotique.com/73252-raspberry-pi-zero-w-realiser-antenne-bluetooth-blea-jeedom/
+https://www.maison-et-domotique.com/73252-raspberry-pi-zero-w-realiser-antenne-bluetooth-blea-jeedom/  
+
+#### Commentaire:
+Les sondes sont fragiles et se cassent facilement dans la terre. Le système est à améliorer.  

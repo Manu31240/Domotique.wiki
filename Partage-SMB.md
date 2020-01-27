@@ -11,4 +11,7 @@ sudo crontab -e
 # verif montage smb liveboxShare pour cam
 5 9 * * * /home/pi/Scripts/MountSMB/verifMount.sh
 ```
+  
+#### Commentaire:
+Article périmé du fait du changement de la livebox pour une livebox fibre sans disque dur.  
 
