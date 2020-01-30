@@ -1,4 +1,4 @@
-Reference des sauvegardes les plus importantes pour le projet:  
+Reference des sauvegardes les plus importantes pour le projet:
 
 # Sauvegarde
   
