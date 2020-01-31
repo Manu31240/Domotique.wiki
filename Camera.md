@@ -61,4 +61,7 @@ rtsp://XXXXX@192.168.1.XXX:554//h264Preview_01_main
 
 #### liens :
 https://reolink.com/wp-content/uploads/2017/01/Reolink-CGI-command-v1.61.pdf
-https://support.reolink.com/hc/en-us/articles/360007011233-How-to-Capture-Live-JPEG-Image-of-Reolink-Cameras-via-Web-Browsers
+https://support.reolink.com/hc/en-us/articles/360007011233-How-to-Capture-Live-JPEG-Image-of-Reolink-Cameras-via-Web-Browsers  
+### Commentaire
+la contrainte de n'avoir que le protocole ftp disponible sur la caméra pour envoyer les flux videos, oblige de monter un partage sur le raspberry.  
+La capsule Airport d'apple ne supporte que SMB, pas de ftp possible.  
