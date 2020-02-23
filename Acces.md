@@ -77,9 +77,17 @@ il suffit de renseigner l'@ ip dans le navigateur.
  `192.168.XX.XX`  
  de renseigner l'identifiant / mot de passe.  
 ## En externe
+En cochant la case  Mon accès à distance, on a la possibilité de se connecter via une url sur la livebox :  
+`https://109.220.xxx.xxx:xxxxx`  
+Il est possible aussi d'y accèder via apps Ma Livebox en activant un compte au préalable sur le reseau local:  
+Gestion à distance  activée  
+1 compte autorisé : joanne.xxxx@xxx.fr  
 
 # Pour accéder a l'Airport plusieurs possibilités :  
 ## En interne
+A partir d'un mac grace aux partages reseaux Airport.  
+A travers un terminal en montant une ressource cifs:  
+`sudo mount -t cifs //192.168.1.XX/Data/xx /xxxx -o credentials=xxxx,auto,sec=ntlm,vers=1.0`  
 
 ## En externe
 
@@ -98,5 +106,9 @@ ssh pi@bluepi
 ## En externe
 * via l'apps Reolink sur mobile  
 * via Jeedom et le plugins camera (cf Camera)    
-* via le nom de domaine camsurvey    
+* via le nom de domaine xxxxx  
+    Ajouter une regle de NAT sur la livebox pour pointer sur le web server d'une camera.  
+    `Web Cam Server	xxx	xxx	TCP	PC-23`  
+  	PC-23 : @camEntrance.  
+    `http://xxx.ddns.net:xxx`  
 * via le logiciel Reolink Client  

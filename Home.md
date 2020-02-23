@@ -1,5 +1,6 @@
 Welcome to the Domotique wiki!   
-_3ème réinstallation Jeedom le 07/11/2018 sur Raspberry PI3 Model B+_
+~~_3ème réinstallation Jeedom le 07/11/2018 sur Raspberry PI3 Model B+_~~ 
+_4ème réinstallation Jeedom le 10/02/2020 sur Raspberry PI3 Model B+ avec disque SSD_
         
 
 >_Les raisons : beaucoup de problèmes de pages corrompus sur la base de donnée (sur RaspberryPi 1)- obligé de démarrer en recovery_  
@@ -10,13 +11,23 @@ _La roue crantée apparait à chaque clic sur jeedom : pb de perf_
 * Ordinateurs
    * MacBook Pro   
    * Raspberry: PI3 B+ 
-   * Arduino Mega 2560 pro  
+   * Arduino Mega 2560 pro 
+   * Raspberry Pi Zero W
+   * Clé USB Bluetooth Sena
+   * Antenne 12dbi
+   * SSD 16Gb Transcend msSATA SSD 370  
+   * Boitier Aluminium Salcar USB 3.0m mSATA SSD  
+   
 * Zwave RaZberry
 * Capteurs
    * Qubino ZMNHCA2, ZMNHADx, ZMNHAA2, ZMNHCDx, ZMNHND1
-   * Fibaro FGS-223, FGS-213, FGSD-002, Fibaro simple switch 2, FGR-222
-   * AeonLabs Range Extender DSD37
-   * sondes MiFlora
+   * Fibaro FGS-223, FGS-213, detecteur fumée FGSD-002, Fibaro simple switch 2, FGR-222
+   * ~~AeonLabs Range Extender DSD37~~
+   * sondes MiFlora  
+   * RFLink 433
+   * Thermostat Tado  
+   
+   
 * Cameras
    * Reolink RLC-410, RLC-422 
 
