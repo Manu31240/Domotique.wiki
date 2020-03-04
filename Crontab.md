@@ -1,11 +1,13 @@
 
 #Pramètre de la Crontab
 `sudo crontab -e`
- 
+
+Ajout des lignes ci-dessous pour lancer les scripts:   
+
 ```
 # image disque tous les lundi à 2h
 0 2 * * 1 /home/pi/Scripts/Backup/img-backup.sh
-# copy des sauvegarde jeedom sur airport tous les jours à midi
+# copy des sauvegardes jeedom sur airport tous les jours à midi
 0 12 * * * /home/pi/Scripts/Backup/jeedom-backup.sh
 # verif des services jeedom tous les jours à minuit
 0 0 * * * /home/pi/Scripts/Monitor/jeedom-monitor.sh

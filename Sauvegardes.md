@@ -14,8 +14,10 @@ Pour sauvegarder tout le Raspberry plusieurs sauvegardes entre en oeuvre :
 
 En plus une image de base avec OS et Jeedom est déposée : Airport\Data\Jeedom\backupJeedomInit.tar.gz   
 
-### Jeedom : sauvegarde serveur Samba   
-Sauvegarde **quotidienne** de la base de donnée Jeedom sur le serveur Samba paramètré dans Jeedom : utiliser le DD de la Livebox   
+### Jeedom : sauvegarde   
+~~Sauvegarde **quotidienne** de la base de donnée Jeedom sur le serveur Samba paramètré dans Jeedom : utiliser le DD de la Livebox~~   
+Sauvegarde **quotidienne** de la base de donnée Jeedom.
+Lancement du script `jeedom-backup.sh` qui copie le fichier tar.gz sur un montage de l'Airport.  
 >HD livebox/XXXXX/JeedomBkp/backup-Jeedom-3.2.16-2019-xx-xx-xxhxx.tar.gz environ 35 minutes
 
 **Jeedom : Sauvegardes**   

@@ -9,3 +9,6 @@ Copier la sauvegarde en local puis cliquer sur Restore
 ## Attention
 la restauration avec un adaptateur usb pour sdCard est très longue, + 5 heures, debit 0,3Mbits/s.    
 Utiliser un adaptateur sdCard pour micro sd  
+
+#### Commentaire:
+Article périmé du fait du changement de la livebox pour une livebox fibre sans disque dur.  

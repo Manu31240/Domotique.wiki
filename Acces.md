@@ -90,6 +90,7 @@ A travers un terminal en montant une ressource cifs:
 `sudo mount -t cifs //192.168.1.XX/Data/xx /xxxx -o credentials=xxxx,auto,sec=ntlm,vers=1.0`  
 
 ## En externe
+Il n'est pas possible d'ouvrir la capsule directement sur internet.  
 
 # Pour accéder à Bluepi plusieurs possibilités :
 ## En interne  
@@ -101,7 +102,9 @@ ssh pi@bluepi
   
 # Pour accéder aux caméras plusieurs possibilités :
 ## En interne  
+* via l'apps Reolink sur mobile 
 * via le logiciel Reolink Client  
+
 
 ## En externe
 * via l'apps Reolink sur mobile  
