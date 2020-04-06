@@ -19,8 +19,14 @@ Reference des sauvegardes les plus importantes pour le projet:
     * correction des logs - 0 log restant  
     * re-inclusion des capteurs présumé mort ou remontant des mauvaises infos  
   ---
-  **bck-SSDrspi20200309.img:** Jeedom 3.3.39  
+  **bck-SSDrspi20200406.img:** Jeedom 3.3.39  
     * maj de tous les plugins  
+    * ajout capteur eclairage exterieur jardin coté piscine
+    * remise en route RFLink
+    
+  **backup-Jeedom-3.3.39-2020-04-06-07h12.tar.gz**
+    * backup de la base de données Jeedom
+    
     
     
     
