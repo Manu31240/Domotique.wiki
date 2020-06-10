@@ -1,5 +1,5 @@
 
-#Pramètre de la Crontab
+#Paramètre de la Crontab
 `sudo crontab -e`
 
 Ajout des lignes ci-dessous pour lancer les scripts:   
@@ -16,6 +16,7 @@ Ajout des lignes ci-dessous pour lancer les scripts:
 0 16 * * * /home/pi/Scripts/Monitor/freespace-monitor.sh
 # verif reseau 2 fois par jour à 10h05 et à 16h05
 5 10 * * * /home/pi/Scripts/Monitor/ping-monitor.sh
-5 16 * * * /home/pi/Scripts/Monitor/ping-monitor.sh
-``
-`
+5 16 * * * /home/pi/Scripts/Monitor/ping-monitor.sh  
+# renouvellement du certbot
+0 3 1 */3 * /etc/certbot certonly >>/home/pi/ssl-renew.log
+```
